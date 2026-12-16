@@ -12,6 +12,8 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   Faces 4.1 respondía con error 500 (JSF 2.1 las pasaba al servlet por defecto). Nuevo filtro
   `modelo.filtro.FiltroRecursos` (`/faces/*`) que reenvía los archivos `.jpg`, `.jpeg`, `.gif`, `.png`, `.css`,
   `.js` e `.ico` a su ruta real. Las vistas no cambian.
+- El alta y la baja de artículos convertían la fecha con el patrón `YYYY-MM-dd` (año de la semana), por lo que
+  algunas fechas se guardaban con otro año (2026-12-01 → 2025-12-27). Ahora usan `yyyy-MM-dd`.
 
 ## [2.0.0] - 2026-12-16
 
