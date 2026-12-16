@@ -14,6 +14,8 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - `WEB-INF/faces-config.xml` vacío, versión 4.1 (la navegación sigue siendo implícita).
 - `WEB-INF/beans.xml` (CDI 4.1, `bean-discovery-mode="annotated"`).
 - `WEB-INF/glassfish-web.xml` con la ruta de la aplicación `/proyectoUII`.
+- `sql/00_crear_bd.sql`: crea el rol `usrtiendasw` y la base de datos `tiendasw` (LATIN1, `C`, `template0`)
+  para PostgreSQL 16; se ejecuta antes de `creacion.sql` y `llenado.sql`.
 
 ### Cambiado
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
