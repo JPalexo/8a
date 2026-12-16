@@ -18,6 +18,8 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   nada. `LoginJB.login()` ahora se queda en la página de login con el mensaje "Usuario o contraseña incorrectos"
   (o "No fue posible iniciar sesión, intente más tarde" si ocurre un error), y `login.xhtml` muestra los mensajes
   con `<h:messages>` debajo del botón.
+- `login.xhtml` tenía el atributo `rendered` en los dos `<f:validateLength>`, que no es válido ahí y generaba un
+  `SEVERE` en el registro del servidor en cada visita. Se quitó (los validadores funcionan igual).
 
 ## [2.0.0] - 2026-12-16
 
