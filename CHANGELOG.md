@@ -11,6 +11,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - `pom.xml` de Maven: empaquetado `war` (`proyectoUII.war`), UTF-8, compilación con `release 17`,
   API `jakarta.jakartaee-web-api` 11.0.0 (provided), controlador `org.postgresql:postgresql` 42.7.15,
   JUnit 5 y los plugins war, surefire y failsafe.
+- `WEB-INF/faces-config.xml` vacío, versión 4.1 (la navegación sigue siendo implícita).
+- `WEB-INF/beans.xml` (CDI 4.1, `bean-discovery-mode="annotated"`).
+- `WEB-INF/glassfish-web.xml` con la ruta de la aplicación `/proyectoUII`.
 
 ### Cambiado
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
@@ -24,10 +27,13 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   (`oConsArticulos`, `oLogin`, `oEdicion`, `oIdentificado`).
 - `LoginJB` recibe `Identificado` con `@Inject` y le asigna el usuario, en lugar de crearlo con `new`
   y guardarlo con `session.setAttribute`; `logout()` sigue invalidando la sesión.
+- `web.xml` de la versión 3.0 (Java EE) a la 6.1 (Jakarta EE): `jakarta.faces.PROJECT_STAGE` y
+  `jakarta.faces.webapp.FacesServlet`; se conservan el mapeo `/faces/*`, la página de bienvenida y los 30 min de sesión.
 
 ### Eliminado
 - `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.
 - `src/conf/MANIFEST.MF` (ahora lo genera Maven).
+- `META-INF/context.xml`, propio de Tomcat (GlassFish lo ignora; la ruta la fija `glassfish-web.xml`).
 
 ## [1.0.0] - 2012
 
