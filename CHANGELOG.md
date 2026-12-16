@@ -5,6 +5,14 @@ Todos los cambios importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.0.1] - 2026-12-16
+
+### Corregido
+- Las imágenes con ruta relativa (`images/...`, `imagenes/SW0000N.jpg`) se piden dentro de `/faces/` y
+  Faces 4.1 respondía con error 500 (JSF 2.1 las pasaba al servlet por defecto). Nuevo filtro
+  `modelo.filtro.FiltroRecursos` (`/faces/*`) que reenvía los archivos `.jpg`, `.jpeg`, `.gif`, `.png`, `.css`,
+  `.js` e `.ico` a su ruta real. Las vistas no cambian.
+
 ## [2.0.0] - 2026-12-16
 
 ### Agregado
