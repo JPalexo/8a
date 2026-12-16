@@ -20,6 +20,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   `ValidarFechaSalida` (casos válidos e inválidos) y el bean `Identificado` (sin usuario, administrador y cliente).
 - Pruebas de integración contra PostgreSQL (`*IT.java`, se ejecutan con `mvn verify` mediante failsafe):
   `Articulo.buscarTodos()` con los artículos de `llenado.sql` y `Usuario.buscarCvePwd()` con contraseña correcta y errónea.
+- `README.md` con requisitos, creación de la BD, compilación, pruebas, despliegue en GlassFish 8,
+  usuarios de prueba y estructura del proyecto.
+- `docs/Informe_diagnostico.pdf`: diagnóstico y plan de migración.
 
 ### Cambiado
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
