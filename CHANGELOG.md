@@ -1,0 +1,17 @@
+# Registro de cambios
+
+Todos los cambios importantes de este proyecto se documentan en este archivo.
+
+El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
+y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
+
+## [2.0.0] - 2026-12-16
+
+## [1.0.0] - 2012
+
+### Agregado
+- Proyecto original `proyectoUII` de 2012 (NetBeans + Ant, JSF 2.1, Java 1.6, Tomcat), importado tal cual:
+  código fuente (`src/`), vistas y recursos web (`web/`), configuración de NetBeans (`nbproject/`) y `build.xml`.
+- Scripts de base de datos de PostgreSQL (`script/creacion.sql` y `script/llenado.sql`).
+- Proyecto de Visual Paradigm (`VP/proyecto JSF UII.vpp`) e imágenes de los diagramas (`imagenes/`).
+- `.gitignore` para excluir carpetas generadas (`build/`, `dist/`, `target/`) y la configuración privada de NetBeans.
