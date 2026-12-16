@@ -19,6 +19,7 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - Pruebas unitarias de `ExportadorCSV` (`ExportadorCSVTest`): BOM y encabezado, artículo simple, campos con coma,
   comillas y saltos de línea, formato de precio y fecha, campos nulos, varios artículos y arreglo vacío o nulo.
 - Prueba de integración `ExportadorCSVIT`: exporta los 4 artículos activos de la BD con los acentos correctos.
+- Sección "Exportar el catálogo a CSV" en el README (botón, quién lo usa y formato del archivo).
 
 ## [2.0.1] - 2026-12-16
 

@@ -63,6 +63,25 @@ Los del script original `llenado.sql`:
 | `admin` | `123456` | Administrador (agrega, modifica y da de baja artículos) |
 | `opp026` | `123456` | Cliente (ve el catálogo con los campos de compra y el botón "Enviar") |
 
+## Exportar el catálogo a CSV
+
+En la página del catálogo (enlace "Consultar catálogo" del menú, `consultarCatalogo.xhtml`), debajo de la tabla, está el botón
+**"Exportar a CSV"**. Lo puede usar cualquier visitante, haya iniciado sesión o no, y descarga el archivo
+`catalogo_AAAAMMDD.csv` (con la fecha del día).
+
+Formato del archivo:
+
+- Solo los artículos **activos** (los que no están dados de baja), los mismos que muestra el catálogo.
+- Columnas: Clave, Nombre, Marca, Categoría, Precio, Existencia, Fecha de salida, Requisitos de hardware,
+  Requisitos de software y Descripción.
+- Separador **coma** y fin de línea CRLF; los campos con comas, comillas o saltos de línea van entre comillas
+  (las comillas internas se duplican, según RFC 4180).
+- Codificación **UTF-8 con BOM**, para que Excel muestre bien los acentos.
+- Precio con dos decimales y punto (`3000.00`); fecha en formato `AAAA-MM-DD`.
+
+El texto lo genera `modelo.ExportadorCSV` (sin dependencias de JSF, con pruebas en `ExportadorCSVTest`) y la
+descarga la hace el bean `oExportacion` (`modelo.jbs.ExportacionCatalogo`).
+
 ## Estructura
 
 ```
@@ -77,7 +96,7 @@ Los del script original `llenado.sql`:
     ├── main/java/modelo/         clases del modelo y acceso a datos (JDBC)
     │   ├── jbs/                  beans CDI usados por las vistas
     │   ├── validadores/          validadores de Faces
-    │   └── filtro/               filtro de acceso (no registrado, igual que en 2012)
+    │   └── filtro/               filtro de imágenes dentro de /faces/ y filtro de acceso (no registrado, igual que en 2012)
     ├── main/webapp/              vistas XHTML, plantillas Facelets, CSS, JS e imágenes
     │   └── WEB-INF/              web.xml, faces-config.xml, beans.xml, glassfish-web.xml
     └── test/java/                pruebas unitarias e integración (JUnit 5)
