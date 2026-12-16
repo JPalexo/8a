@@ -16,6 +16,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
 - Scripts de base de datos: `script/` → `sql/`.
 - Diagramas: `VP/` → `diagramas/vp/` e `imagenes/` → `diagramas/imagenes/`.
+- Imports `javax.faces.*` y `javax.servlet.*` → `jakarta.faces.*` y `jakarta.servlet.*` en validadores,
+  `LoginJB` y `FiltroAcceso` (las anotaciones `javax.faces.bean` se reemplazan aparte).
+- `AccesoDatos`: `Class.forName(...).newInstance()`, obsoleto desde Java 9, → `getDeclaredConstructor().newInstance()`.
 
 ### Eliminado
 - `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.

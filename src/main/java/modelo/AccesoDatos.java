@@ -35,7 +35,7 @@ public final class AccesoDatos {
 		
         try 
 		{
-            Class.forName ("org.postgresql.Driver").newInstance();
+            Class.forName ("org.postgresql.Driver").getDeclaredConstructor().newInstance();
             oConexion = DriverManager.getConnection(sUrl, sUsr, sPwd);
         } catch(SQLException e) {
             throw e;
