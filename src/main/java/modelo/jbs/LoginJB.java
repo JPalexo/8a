@@ -55,6 +55,7 @@ public class LoginJB implements Serializable {
         HttpSession session =
         (HttpSession)facesContext.getExternalContext().
         getSession(false);
+        oIdentificado.setUsuario(null);
         if (session != null){
             session.invalidate();
         }

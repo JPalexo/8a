@@ -35,6 +35,11 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   `jakarta.faces.html|core|facelets` y `http://java.sun.com/jsp/jstl/core` → `jakarta.tags.core`.
   El contenido y el diseño de las vistas no cambian.
 
+### Corregido
+- Al cerrar sesión, la página de respuesta seguía mostrando "Bienvenido" y "Logout": con CDI el bean de sesión
+  `Identificado` sigue activo hasta el final de la petición. `logout()` ahora le quita el usuario antes de invalidar
+  la sesión, como pasaba con JSF 2.1.
+
 ### Eliminado
 - `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.
 - `src/conf/MANIFEST.MF` (ahora lo genera Maven).
