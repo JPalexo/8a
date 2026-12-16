@@ -5,6 +5,18 @@ Todos los cambios importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.1.0] - 2026-12-16
+
+### Agregado
+- Exportación del catálogo a CSV: botón "Exportar a CSV" debajo de la tabla de `consultarCatalogo.xhtml`,
+  visible para todos los usuarios (con o sin sesión). Descarga `catalogo_AAAAMMDD.csv` con los artículos activos
+  (los mismos que muestra el catálogo) y las columnas Clave, Nombre, Marca, Categoría, Precio, Existencia,
+  Fecha de salida, Requisitos de hardware, Requisitos de software y Descripción.
+- `modelo.ExportadorCSV`: genera el texto CSV (separador coma, fin de línea CRLF, UTF-8 con BOM, comillas según
+  RFC 4180, precio con dos decimales y punto, fecha `yyyy-MM-dd`). No depende de JSF.
+- `modelo.jbs.ExportacionCatalogo` (`oExportacion`, CDI `@RequestScoped`): acción `exportar()` que escribe el
+  archivo en la respuesta como `text/csv` y muestra un mensaje si ocurre un error.
+
 ## [2.0.1] - 2026-12-16
 
 ### Agregado
