@@ -19,6 +19,11 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - Imports `javax.faces.*` y `javax.servlet.*` → `jakarta.faces.*` y `jakarta.servlet.*` en validadores,
   `LoginJB` y `FiltroAcceso` (las anotaciones `javax.faces.bean` se reemplazan aparte).
 - `AccesoDatos`: `Class.forName(...).newInstance()`, obsoleto desde Java 9, → `getDeclaredConstructor().newInstance()`.
+- Managed beans de JSF (`@ManagedBean`, `javax.faces.bean.*Scoped`) → beans CDI con `@Named` y
+  `jakarta.enterprise.context.RequestScoped`/`SessionScoped`, con los mismos nombres EL
+  (`oConsArticulos`, `oLogin`, `oEdicion`, `oIdentificado`).
+- `LoginJB` recibe `Identificado` con `@Inject` y le asigna el usuario, en lugar de crearlo con `new`
+  y guardarlo con `session.setAttribute`; `logout()` sigue invalidando la sesión.
 
 ### Eliminado
 - `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.
