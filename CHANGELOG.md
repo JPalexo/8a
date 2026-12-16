@@ -7,6 +7,20 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [2.0.0] - 2026-12-16
 
+### Agregado
+- `pom.xml` de Maven: empaquetado `war` (`proyectoUII.war`), UTF-8, compilación con `release 17`,
+  API `jakarta.jakartaee-web-api` 11.0.0 (provided), controlador `org.postgresql:postgresql` 42.7.15,
+  JUnit 5 y los plugins war, surefire y failsafe.
+
+### Cambiado
+- Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
+- Scripts de base de datos: `script/` → `sql/`.
+- Diagramas: `VP/` → `diagramas/vp/` e `imagenes/` → `diagramas/imagenes/`.
+
+### Eliminado
+- `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.
+- `src/conf/MANIFEST.MF` (ahora lo genera Maven).
+
 ## [1.0.0] - 2012
 
 ### Agregado
