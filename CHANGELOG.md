@@ -29,6 +29,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   y guardarlo con `session.setAttribute`; `logout()` sigue invalidando la sesión.
 - `web.xml` de la versión 3.0 (Java EE) a la 6.1 (Jakarta EE): `jakarta.faces.PROJECT_STAGE` y
   `jakarta.faces.webapp.FacesServlet`; se conservan el mapeo `/faces/*`, la página de bienvenida y los 30 min de sesión.
+- Espacios de nombres de las 14 vistas XHTML: `http://java.sun.com/jsf/html|core|facelets` →
+  `jakarta.faces.html|core|facelets` y `http://java.sun.com/jsp/jstl/core` → `jakarta.tags.core`.
+  El contenido y el diseño de las vistas no cambian.
 
 ### Eliminado
 - `build.xml` y `nbproject/` (proyecto Ant de NetBeans), reemplazados por `pom.xml`.
