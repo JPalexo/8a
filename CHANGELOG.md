@@ -23,6 +23,8 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - `README.md` con requisitos, creación de la BD, compilación, pruebas, despliegue en GlassFish 8,
   usuarios de prueba y estructura del proyecto.
 - `docs/Informe_diagnostico.pdf`: diagnóstico y plan de migración.
+- `.gitattributes` que marca los PDF y el proyecto de Visual Paradigm como binarios, para que Git no
+  modifique sus saltos de línea.
 
 ### Cambiado
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
