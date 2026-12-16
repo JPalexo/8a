@@ -16,6 +16,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   RFC 4180, precio con dos decimales y punto, fecha `yyyy-MM-dd`). No depende de JSF.
 - `modelo.jbs.ExportacionCatalogo` (`oExportacion`, CDI `@RequestScoped`): acción `exportar()` que escribe el
   archivo en la respuesta como `text/csv` y muestra un mensaje si ocurre un error.
+- Pruebas unitarias de `ExportadorCSV` (`ExportadorCSVTest`): BOM y encabezado, artículo simple, campos con coma,
+  comillas y saltos de línea, formato de precio y fecha, campos nulos, varios artículos y arreglo vacío o nulo.
+- Prueba de integración `ExportadorCSVIT`: exporta los 4 artículos activos de la BD con los acentos correctos.
 
 ## [2.0.1] - 2026-12-16
 
