@@ -32,9 +32,8 @@ PGCLIENTENCODING=LATIN1 psql -h localhost -U usrtiendasw -d tiendasw -f sql/llen
 
 En Windows (PowerShell), antes del último comando: `$env:PGCLIENTENCODING = "LATIN1"`.
 
-Hay dos errores esperados que vienen de los scripts originales y no afectan a la aplicación:
-`creacion.sql` intenta crear otra vez el usuario `usrtiendasw` (ya lo creó `00_crear_bd.sql`) y
-`llenado.sql` intenta insertar el cliente `opp`, que no existe en la tabla `usuario`.
+Hay un error esperado que viene del script original y no afecta a la aplicación:
+`creacion.sql` intenta crear otra vez el usuario `usrtiendasw` (ya lo creó `00_crear_bd.sql`).
 
 ## 2. Compilar y probar
 
@@ -62,9 +61,7 @@ Los del script original `llenado.sql`:
 | Usuario | Contraseña | Rol |
 |---|---|---|
 | `admin` | `123456` | Administrador (agrega, modifica y da de baja artículos) |
-
-El usuario `opp026` (tipo cliente) también está en el script, pero no puede iniciar sesión porque
-su registro en la tabla `cliente` no se inserta (ver el segundo error esperado del paso 1).
+| `opp026` | `123456` | Cliente (ve el catálogo con los campos de compra y el botón "Enviar") |
 
 ## Estructura
 

@@ -7,6 +7,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [2.0.1] - 2026-12-16
 
+### Agregado
+- Prueba de integración `ClienteIT`: `Cliente.buscarCvePwd()` encuentra al cliente `opp026` con su contraseña.
+
 ### Corregido
 - Las imágenes con ruta relativa (`images/...`, `imagenes/SW0000N.jpg`) se piden dentro de `/faces/` y
   Faces 4.1 respondía con error 500 (JSF 2.1 las pasaba al servlet por defecto). Nuevo filtro
@@ -20,6 +23,9 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   con `<h:messages>` debajo del botón.
 - `login.xhtml` tenía el atributo `rendered` en los dos `<f:validateLength>`, que no es válido ahí y generaba un
   `SEVERE` en el registro del servidor en cada visita. Se quitó (los validadores funcionan igual).
+- `sql/llenado.sql` insertaba el cliente de prueba con la clave `opp`, que no existe en la tabla `usuario`
+  (violaba la llave foránea), por lo que el cliente `opp026` no podía iniciar sesión. Ahora usa `opp026`.
+  README actualizado con los usuarios de prueba.
 
 ## [2.0.0] - 2026-12-16
 
