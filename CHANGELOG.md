@@ -14,6 +14,10 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
   `.js` e `.ico` a su ruta real. Las vistas no cambian.
 - El alta y la baja de artículos convertían la fecha con el patrón `YYYY-MM-dd` (año de la semana), por lo que
   algunas fechas se guardaban con otro año (2026-12-01 → 2025-12-27). Ahora usan `yyyy-MM-dd`.
+- Con un usuario o contraseña incorrectos, el login navegaba a un resultado inexistente (`failure`) sin avisar
+  nada. `LoginJB.login()` ahora se queda en la página de login con el mensaje "Usuario o contraseña incorrectos"
+  (o "No fue posible iniciar sesión, intente más tarde" si ocurre un error), y `login.xhtml` muestra los mensajes
+  con `<h:messages>` debajo del botón.
 
 ## [2.0.0] - 2026-12-16
 
