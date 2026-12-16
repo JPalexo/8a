@@ -16,6 +16,10 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - `WEB-INF/glassfish-web.xml` con la ruta de la aplicación `/proyectoUII`.
 - `sql/00_crear_bd.sql`: crea el rol `usrtiendasw` y la base de datos `tiendasw` (LATIN1, `C`, `template0`)
   para PostgreSQL 16; se ejecuta antes de `creacion.sql` y `llenado.sql`.
+- Pruebas unitarias con JUnit 5 (`mvn test`): validadores `ValidarUsuarioNombre`, `ValidarUsuarioPsswd` y
+  `ValidarFechaSalida` (casos válidos e inválidos) y el bean `Identificado` (sin usuario, administrador y cliente).
+- Pruebas de integración contra PostgreSQL (`*IT.java`, se ejecutan con `mvn verify` mediante failsafe):
+  `Articulo.buscarTodos()` con los artículos de `llenado.sql` y `Usuario.buscarCvePwd()` con contraseña correcta y errónea.
 
 ### Cambiado
 - Estructura de carpetas de Maven: `proyectoUII/src/java` → `src/main/java`, `proyectoUII/web` → `src/main/webapp`.
