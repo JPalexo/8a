@@ -8,7 +8,7 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 ## [2.1.1] - 2026-12-16
 
 ### Agregado
-- `README.md` incluye el enlace del repositorio en GitHub (https://github.com/JPalexo/8a).
+- `README.md` incluye el enlace del repositorio en GitHub (https://github.com/JPalexo/proyectoUII).
 
 ### Cambiado
 - `docs/Informe_diagnostico.pdf` actualizado: la sección 8 registra el estado de cada defecto encontrado

@@ -4,7 +4,7 @@ Aplicación web de 2012 hecha con JSF (catálogo de software con login de admini
 agregar, modificar y dar de baja artículos), migrada de NetBeans/Ant + JSF 2.1 + Java 1.6 + Tomcat a
 **Maven + Jakarta EE 11 (Faces 4.1, CDI 4.1) + Java 17 + GlassFish 8**, sin cambios de comportamiento.
 
-Repositorio: https://github.com/JPalexo/8a
+Repositorio: https://github.com/JPalexo/proyectoUII
 
 El diagnóstico y el plan de migración están en [`docs/Informe_diagnostico.pdf`](docs/Informe_diagnostico.pdf)
 y el detalle de los cambios en [`CHANGELOG.md`](CHANGELOG.md).
