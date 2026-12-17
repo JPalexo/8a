@@ -7,6 +7,10 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [2.1.1] - 2026-12-16
 
+### Cambiado
+- `docs/Informe_diagnostico.pdf` actualizado: la sección 8 registra el estado de cada defecto encontrado
+  y la sección 9 el resultado de la verificación de la aplicación migrada.
+
 ### Corregido
 - El alta de artículos guardaba la fecha de salida un día antes (2026-12-01 → 2026-11-30)
   porque `f:convertDateTime` usa UTC por omisión. `web.xml` ahora define el parámetro
