@@ -5,6 +5,17 @@ Todos los cambios importantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [2.1.1] - 2026-12-16
+
+### Corregido
+- El alta de artículos guardaba la fecha de salida un día antes (2026-12-01 → 2026-11-30)
+  porque `f:convertDateTime` usa UTC por omisión. `web.xml` ahora define el parámetro
+  `jakarta.faces.DATETIMECONVERTER_DEFAULT_TIMEZONE_IS_SYSTEM_TIMEZONE` = `true`, así que los convertidores
+  de fecha usan la zona horaria del servidor. Las vistas no cambian.
+- El código original compensaba ese error solo en la modificación: `Articulo.modificar()` sumaba un día
+  a la fecha antes de guardarla. Con la zona horaria del servidor ese ajuste sobraba (2026-12-05 → 2026-12-06),
+  así que se quitó junto con los dos `System.out.println` de depuración que lo acompañaban.
+
 ## [2.1.0] - 2026-12-16
 
 ### Agregado

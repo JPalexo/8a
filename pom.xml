@@ -6,7 +6,7 @@
 
     <groupId>mx.uv</groupId>
     <artifactId>proyectoUII</artifactId>
-    <version>2.1.0</version>
+    <version>2.1.1</version>
     <packaging>war</packaging>
 
     <name>proyectoUII</name>
