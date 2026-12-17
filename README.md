@@ -66,7 +66,7 @@ Los del script original `llenado.sql`:
 ## Exportar el catálogo a CSV
 
 En la página del catálogo (enlace "Consultar catálogo" del menú, `consultarCatalogo.xhtml`), debajo de la tabla, está el botón
-**"Exportar a CSV"**. Lo puede usar cualquier visitante, haya iniciado sesión o no, y descarga el archivo
+**"Exportar"** (al pasar el ratón dice "Exportar el catálogo a CSV"). Lo puede usar cualquier visitante, haya iniciado sesión o no, y descarga el archivo
 `catalogo_AAAAMMDD.csv` (con la fecha del día).
 
 Formato del archivo:

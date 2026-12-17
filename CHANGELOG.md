@@ -19,6 +19,8 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - El código original compensaba ese error solo en la modificación: `Articulo.modificar()` sumaba un día
   a la fecha antes de guardarla. Con la zona horaria del servidor ese ajuste sobraba (2026-12-05 → 2026-12-06),
   así que se quitó junto con los dos `System.out.println` de depuración que lo acompañaban.
+- El botón de exportación del catálogo se veía cortado ("EXPORTAR A C…") porque el estilo `submit2` usa una imagen
+  de fondo de 88 px. Ahora dice "Exportar" y su `title` es "Exportar el catálogo a CSV". `estilos.css` no cambia.
 
 ## [2.1.0] - 2026-12-16
 
